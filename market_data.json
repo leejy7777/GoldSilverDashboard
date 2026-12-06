@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-06 09:20:26",
+    "last_updated": "2026-12-06 16:54:06",
     "usd_krw": 1322.699951171875,
     "metals": [
         {
@@ -5067,8 +5067,8 @@
         {
             "name": "Silver (선물)",
             "symbol": "SI=F",
-            "current": 45.68,
-            "change_percent": -0.53,
+            "current": 46.12,
+            "change_percent": 0.43,
             "stats": {
                 "mean": 35.8,
                 "median": 28.35,
@@ -7592,7 +7592,7 @@
                     42.8,
                     44.24,
                     45.93,
-                    45.68
+                    46.12
                 ]
             }
         },
