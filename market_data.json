@@ -1,12 +1,12 @@
 {
-    "last_updated": "2026-12-19 03:14:10",
-    "usd_krw": 1341.1199951171875,
+    "last_updated": "2026-12-19 07:14:39",
+    "usd_krw": 1343.010009765625,
     "metals": [
         {
             "name": "Gold (선물)",
             "symbol": "GC=F",
-            "current": 3678.1,
-            "change_percent": -1.51,
+            "current": 3675.1,
+            "change_percent": -1.59,
             "stats": {
                 "mean": 2792.39,
                 "median": 2376.65,
@@ -2532,17 +2532,17 @@
                     3738.1,
                     3638.8,
                     3734.6,
-                    3678.1
+                    3675.1
                 ]
             }
         },
         {
             "name": "Gold (현물 ETF)",
             "symbol": "GLD",
-            "current": 335.1,
-            "change_percent": -1.21,
+            "current": 333.99,
+            "change_percent": -1.53,
             "stats": {
-                "mean": 256.63,
+                "mean": 256.62,
                 "median": 219.36,
                 "high": 495.9,
                 "low": 151.23
@@ -5060,15 +5060,15 @@
                     339.13,
                     335.09,
                     339.19,
-                    335.1
+                    333.99
                 ]
             }
         },
         {
             "name": "Silver (선물)",
             "symbol": "SI=F",
-            "current": 43.26,
-            "change_percent": -0.15,
+            "current": 43.1,
+            "change_percent": -0.5,
             "stats": {
                 "mean": 35.97,
                 "median": 28.84,
@@ -7592,15 +7592,15 @@
                     42.94,
                     41.38,
                     43.32,
-                    43.26
+                    43.1
                 ]
             }
         },
         {
             "name": "Silver (현물 ETF)",
             "symbol": "SLV",
-            "current": 38.79,
-            "change_percent": -1.27,
+            "current": 38.51,
+            "change_percent": -1.99,
             "stats": {
                 "mean": 32.8,
                 "median": 26.39,
@@ -10120,7 +10120,7 @@
                     38.58,
                     38.25,
                     39.29,
-                    38.79
+                    38.51
                 ]
             }
         }
