@@ -1,14 +1,14 @@
 {
-    "last_updated": "2026-12-18 14:41:20",
-    "usd_krw": 1342.56005859375,
+    "last_updated": "2026-12-18 22:07:01",
+    "usd_krw": 1344.81005859375,
     "metals": [
         {
             "name": "Gold (선물)",
             "symbol": "GC=F",
-            "current": 3692.5,
-            "change_percent": -1.13,
+            "current": 3674.6,
+            "change_percent": -1.61,
             "stats": {
-                "mean": 2792.4,
+                "mean": 2792.39,
                 "median": 2376.65,
                 "high": 5318.4,
                 "low": 1630.9
@@ -2532,7 +2532,7 @@
                     3738.1,
                     3638.8,
                     3734.6,
-                    3692.5
+                    3674.6
                 ]
             }
         },
@@ -5065,8 +5065,8 @@
         {
             "name": "Silver (선물)",
             "symbol": "SI=F",
-            "current": 42.88,
-            "change_percent": -1.03,
+            "current": 42.81,
+            "change_percent": -1.19,
             "stats": {
                 "mean": 35.97,
                 "median": 28.84,
@@ -7590,7 +7590,7 @@
                     42.94,
                     41.38,
                     43.32,
-                    42.88
+                    42.81
                 ]
             }
         },
