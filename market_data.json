@@ -1,6 +1,6 @@
 {
-    "last_updated": "2026-12-19 07:14:39",
-    "usd_krw": 1343.010009765625,
+    "last_updated": "2026-12-19 10:27:27",
+    "usd_krw": 1344.02001953125,
     "metals": [
         {
             "name": "Gold (선물)",
@@ -2539,13 +2539,13 @@
         {
             "name": "Gold (현물 ETF)",
             "symbol": "GLD",
-            "current": 333.99,
-            "change_percent": -1.53,
+            "current": NaN,
+            "change_percent": NaN,
             "stats": {
-                "mean": 256.62,
-                "median": 219.36,
-                "high": 495.9,
-                "low": 151.23
+                "mean": NaN,
+                "median": NaN,
+                "high": NaN,
+                "low": NaN
             },
             "history": {
                 "labels": [
@@ -5060,7 +5060,7 @@
                     339.13,
                     335.09,
                     339.19,
-                    333.99
+                    NaN
                 ]
             }
         },
@@ -7599,13 +7599,13 @@
         {
             "name": "Silver (현물 ETF)",
             "symbol": "SLV",
-            "current": 38.51,
-            "change_percent": -1.99,
+            "current": NaN,
+            "change_percent": NaN,
             "stats": {
-                "mean": 32.8,
-                "median": 26.39,
-                "high": 105.6,
-                "low": 16.38
+                "mean": NaN,
+                "median": NaN,
+                "high": NaN,
+                "low": NaN
             },
             "history": {
                 "labels": [
@@ -10120,7 +10120,7 @@
                     38.58,
                     38.25,
                     39.29,
-                    38.51
+                    NaN
                 ]
             }
         }
