@@ -1,14 +1,14 @@
 {
-    "last_updated": "2026-12-22 04:15:54",
-    "usd_krw": 1333.9100341796875,
+    "last_updated": "2026-12-22 10:40:19",
+    "usd_krw": 1336.0799560546875,
     "metals": [
         {
             "name": "Gold (선물)",
             "symbol": "GC=F",
-            "current": 3635.6,
-            "change_percent": -1.15,
+            "current": 3623.2,
+            "change_percent": -1.49,
             "stats": {
-                "mean": 2793.85,
+                "mean": 2793.84,
                 "median": 2378.75,
                 "high": 5318.4,
                 "low": 1630.9
@@ -2532,24 +2532,23 @@
                     3638.8,
                     3734.6,
                     3677.9,
-                    3635.6
+                    3623.2
                 ]
             }
         },
         {
             "name": "Gold (현물 ETF)",
             "symbol": "GLD",
-            "current": 331.58,
-            "change_percent": -0.72,
+            "current": NaN,
+            "change_percent": NaN,
             "stats": {
-                "mean": 256.76,
-                "median": 219.43,
-                "high": 495.9,
-                "low": 151.23
+                "mean": NaN,
+                "median": NaN,
+                "high": NaN,
+                "low": NaN
             },
             "history": {
                 "labels": [
-                    "2021-12-21",
                     "2021-12-22",
                     "2021-12-23",
                     "2021-12-27",
@@ -3806,7 +3805,6 @@
                     "2026-12-21"
                 ],
                 "data": [
-                    167.02,
                     168.59,
                     168.97,
                     169.37,
@@ -5060,15 +5058,15 @@
                     335.09,
                     339.19,
                     333.99,
-                    331.58
+                    NaN
                 ]
             }
         },
         {
             "name": "Silver (선물)",
             "symbol": "SI=F",
-            "current": 42.28,
-            "change_percent": -1.09,
+            "current": 42.03,
+            "change_percent": -1.66,
             "stats": {
                 "mean": 35.98,
                 "median": 28.91,
@@ -7592,24 +7590,23 @@
                     41.38,
                     43.32,
                     42.75,
-                    42.28
+                    42.03
                 ]
             }
         },
         {
             "name": "Silver (현물 ETF)",
             "symbol": "SLV",
-            "current": 38.01,
-            "change_percent": -1.3,
+            "current": NaN,
+            "change_percent": NaN,
             "stats": {
-                "mean": 32.82,
-                "median": 26.39,
-                "high": 105.6,
-                "low": 16.38
+                "mean": NaN,
+                "median": NaN,
+                "high": NaN,
+                "low": NaN
             },
             "history": {
                 "labels": [
-                    "2021-12-21",
                     "2021-12-22",
                     "2021-12-23",
                     "2021-12-27",
@@ -8866,7 +8863,6 @@
                     "2026-12-21"
                 ],
                 "data": [
-                    20.77,
                     21.1,
                     21.16,
                     21.33,
@@ -10120,7 +10116,7 @@
                     38.25,
                     39.29,
                     38.51,
-                    38.01
+                    NaN
                 ]
             }
         }
